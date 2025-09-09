@@ -1,0 +1,18 @@
+#include <Arduino.h>
+#include <TFT_eSPI.h>
+#include "duck2.h"
+
+TFT_eSPI tft = TFT_eSPI();
+
+void setup() {
+  Serial.begin(115200);
+  tft.init();
+  tft.setRotation(0);
+  tft.fillScreen(TFT_BLACK);
+
+  // Exibe a imagem
+  tft.pushImage(0, 0, img2display_width, img2display_height, img2display);
+}
+
+void loop() {
+}
